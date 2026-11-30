@@ -44,8 +44,8 @@ spec:
 
   # Container 3: Image with built-in executable (no overrides needed)
   - name: custom-app
-    image: alpine:3.19
-    # Alpine's default command is "/bin/sh" which exits
+    image: busybox:1.36
+    # BusyBox's default command is "sh" which exits
     # We rely on this behavior to test default execution
     imagePullPolicy: Always
 
